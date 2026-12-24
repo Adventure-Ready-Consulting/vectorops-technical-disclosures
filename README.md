@@ -35,6 +35,7 @@ Authoritative versions are published through numbered GitHub Releases.
 | Version | Title | Publication Date | Release |
 |---|---|---|---|
 | 1.0.1 | VectorOPS Technical Disclosure | September 21, 2026 | [Technical Disclosure 1.0.1](https://github.com/Adventure-Ready-Consulting/vectorops-technical-disclosures/releases/tag/disclosure-v1.0.1) |
+| 1.1 | Context-aware Visual Scoring for Live Video, Recordings, and Image Collections | December 24, 2026 | [Technical Disclosure 1.1](https://github.com/Adventure-Ready-Consulting/vectorops-technical-disclosures/releases/tag/disclosure-v1.1) |
 
 Each release may include:
 

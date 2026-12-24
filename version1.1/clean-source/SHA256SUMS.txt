@@ -1,0 +1,2 @@
+4b347b646f3fb63a32147f5a3ac743a2ee561bab3cc6bdc25e908ee4c7215b6c  README.md
+1dfa8bb51632282dd4f7a5c2809f46892413ef0ca67c40b710c3cdb61967eab7  VectorOPS-Technical-Disclosure-v1.1.pdf
